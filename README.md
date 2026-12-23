@@ -1,16 +1,9 @@
 # 💬 Bubble Chat
 
-A real-time chat application built with Next.js and Socket.IO.
+A real-time chat application built with Next.js and Socket.IO. (ui by ai, logic my me)
 
 ---
 Demo : https://tinyurl.com/bubblechat001
-  
-### Home Page 
-<img width="1468" height="803" alt="image" src="https://github.com/user-attachments/assets/1c3994e0-d464-46f3-90d4-df1c52dc53e1" />
-
-### Chat Page
-<img width="1470" height="803" alt="image" src="https://github.com/user-attachments/assets/24f58890-dd23-4f9f-b93a-5e1b20689ff5" />
-
 
 ## ⚙️ Environment Setup
 
