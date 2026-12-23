@@ -1,7 +1,7 @@
 # 💬 Bubble Chat
 
 A real-time chat application built with Next.js and Socket.IO.
-
+(UI by Ai, logic by me)
 ---
 Demo : https://bubble-chat-nine.vercel.app/
   
