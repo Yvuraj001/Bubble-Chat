@@ -1,4 +1,4 @@
-import Navbar from "./components/Navbar";
+import "@fontsource-variable/dm-sans";
 import { ToastContainer, Slide } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
 import "./globals.css";
@@ -14,24 +14,20 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" className="min-h-screen bg-[#f8fafc] text-[#0f172a] antialiased selection:bg-[#bae6fd] selection:text-[#0f172a]">
-      <body className="flex flex-col min-h-screen bg-[#f8fafc] text-[#0f172a] overflow-x-hidden font-body">
-        <Navbar />
+    <html lang="en">
+      <body className="antialiased">
         <ToastContainer
-          position="top-right"
-          autoClose={3000}
-          hideProgressBar={false}
-          newestOnTop={true}
+          position="top-center"
+          autoClose={2400}
+          hideProgressBar
+          closeButton={false}
           closeOnClick
-          rtl={false}
           pauseOnFocusLoss={false}
-          draggable
-          pauseOnHover
-          theme="light"
+          theme="dark"
           transition={Slide}
-          toastClassName="!bg-white !border !border-[#e2e8f0] !rounded-xl !shadow-lg !text-[#0f172a] !p-0 font-mono"
+          limit={2}
         />
-        <main className="flex-1 flex flex-col">{children}</main>
+        {children}
       </body>
     </html>
   );
