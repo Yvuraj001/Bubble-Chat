@@ -3,7 +3,7 @@
 A real-time chat application built with Next.js and Socket.IO. (ui by ai, logic my me)
 
 ---
-Demo : https://tinyurl.com/bubblechat001
+Demo : https://bubble-chat-nine.vercel.app/
 
 ## ⚙️ Environment Setup
 
@@ -28,3 +28,5 @@ REDIS_URL=yourlocalurl
 ```
 ---
 
+### Some Yapping: 
+```The point of this project was to learn Websockets, that i did by creating a Backend that manages message-relay, new person joining, cacheing messages for new user(trick to bypass some issues) et cetra-et cetra. UI was optional but by weekly credits were going waste. So i put them to use here in the frontend of this project.```
